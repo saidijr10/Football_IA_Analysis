@@ -8,7 +8,7 @@ Le projet permet de :
 - Visualiser l'**importance des features** (stats des joueurs) pour chaque modèle.  
 - Comparer les modèles et interpréter les résultats facilement.  
 
-Le dataset utilisé contient des informations détaillées sur les joueurs : buts, passes décisives, minutes jouées, clean sheets, etc.  
+Le dataset utilisé contient des informations détaillées sur les joueurs de la Premier League : buts, passes décisives, minutes jouées, clean sheets, etc.  
 
 ---
 
